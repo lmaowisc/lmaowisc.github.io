@@ -39,6 +39,26 @@ toc-depth: 2
 :::: {.pub-entry role="article"}
 
 ::: {.pub-title}
+[Group sequential analysis of pairwise treatment effects under continuing follow-up](https://arxiv.org/abs/2612.17891){target="_blank"}
+:::
+
+::: {.pub-authors}
+**Mao, L.** [{{< fa envelope >}}]{.pub-icon role="img" aria-label="Corresponding author" title="Corresponding author"} and Kim, K.
+:::
+
+::: {.pub-citation}
+arXiv:2612.17891, 2026. [{{< ai open-access >}}]{.pub-icon role="img" aria-label="Open access" title="Open access"}
+:::
+
+::: {.pub-resources}
+[[Presentation](../slides/gpc-group-sequential.pdf){target="_blank" rel="noopener noreferrer"}]{.pub-resource} [R package: [`gpcseq`](https://github.com/lmaowisc/gpcseq){target="_blank"}]{.pub-resource}
+:::
+
+::::
+
+:::: {.pub-entry role="article"}
+
+::: {.pub-title}
 [Aalen-Johansen as an augmented IPCW estimator](https://arxiv.org/abs/2611.32026){target="_blank"}
 :::
 
