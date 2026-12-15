@@ -14,6 +14,8 @@
 .pub-icon .fa-envelope,.pub-legend .fa-envelope { font-size:.82em; }
 .pub-icon .ai-open-access,.pub-legend .ai-open-access { font-size:1em; }
 #quarto-document-content { padding-bottom:1.5rem; }
+/* Reserve space for the fixed header on direct links until Quarto measures it. */
+section:target::before { content:""; display:block; height:5rem; margin:-5rem 0 0; }
 #quarto-document-content > section:first-of-type { margin-top:1.9rem; }
 #quarto-document-content > section + section { margin-top:2.4rem; }
 #quarto-document-content > section > h2 { font-size:1.4rem; line-height:1.2; font-weight:600; margin:0 0 1rem; padding:0 0 .45rem; border-bottom:1px solid var(--line); }

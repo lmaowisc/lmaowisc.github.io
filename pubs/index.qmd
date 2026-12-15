@@ -1,7 +1,7 @@
 ---
 title: "Publications"
 css:
-  - pubs.css?v=4
+  - pubs.css?v=5
 toc: true
 toc-depth: 2
 ---
@@ -115,6 +115,22 @@ Anagnostopoulos, A.A., Heidenreich, J.F., Roshanshad, A., Tamada, D., Panagiotop
 :::: {.pub-entry role="article"}
 
 ::: {.pub-title}
+[Inherent variability in corticomedullary differentiation on urothelial phase images in three-phase CT urography](https://doi.org/10.1067/j.cpradiol.2026.12.003)
+:::
+
+::: {.pub-authors}
+Ansari, N., **Mao, L.**, Hassan, M., and Wentland, A.L.
+:::
+
+::: {.pub-citation}
+[*Current Problems in Diagnostic Radiology*](https://www.sciencedirect.com/journal/current-problems-in-diagnostic-radiology){target="_blank"}, 2026, 10.1067/j.cpradiol.2026.12.003.
+:::
+
+::::
+
+:::: {.pub-entry role="article"}
+
+::: {.pub-title}
 [Abdominal CT findings on the day of death in patients with solid organ malignancies](https://doi.org/10.1007/s00261-026-05781-x)
 :::
 
@@ -139,7 +155,7 @@ Keigley, Q.J., Henze Bancroft, L.C., Salem, K., Su, K.-H., Mehranian, A., Spangl
 :::
 
 ::: {.pub-citation}
-[*EJNMMI Physics*](https://ejnmmiphys.springeropen.com/){target="_blank"}, 2026, 10.1186/s40658-026-00918-9. [{{< ai open-access >}}]{.pub-icon role="img" aria-label="Open access" title="Open access"}
+[*EJNMMI Physics*](https://ejnmmiphys.springeropen.com/){target="_blank"}, 2026, 13, 100. [{{< ai open-access >}}]{.pub-icon role="img" aria-label="Open access" title="Open access"}
 :::
 
 ::::
@@ -1717,7 +1733,7 @@ Oramasionwu, C.U., Kashuba, A.D., Napravnik, S., Wohl, D.A., **Mao, L.**, and Ad
 :::: {.pub-entry role="article"}
 
 ::: {.pub-title}
-[Factors associated with polypharmacy and the prescription of multiple medications among persons living with HIV (PLWH) compared with non-PLWH](https://doi.org/10.1080/09540121.2015.1109583){target="_blank"}
+[Factors associated with polypharmacy and the prescription of multiple medications among persons living with HIV (PLWH) compared to non-PLWH](https://doi.org/10.1080/09540121.2015.1109583){target="_blank"}
 :::
 
 ::: {.pub-authors}
@@ -1725,7 +1741,7 @@ Moore, H.N., **Mao, L.**, and Oramasionwu, C.U.
 :::
 
 ::: {.pub-citation}
-[*AIDS Care*](https://www.tandfonline.com/journals/caic20){target="_blank"}, 2015, 1143-1148.
+[*AIDS Care*](https://www.tandfonline.com/journals/caic20){target="_blank"}, 2015, 27, 1443-1448.
 :::
 
 ::::
