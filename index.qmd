@@ -4,7 +4,7 @@ subtitle: "Associate Professor of Biostatistics and Medical Informatics"
 description: "Lu Mao, Associate Professor at the University of Wisconsin–Madison. Research in survival analysis, causal inference, and clinical trials; courses, methods papers, and statistical writing."
 image: dc.jpg
 css:
-  - home.css?v=31
+  - home.css?v=32
 toc: false
 title-block-style: default
 ---
@@ -39,8 +39,8 @@ title-block-style: default
 </section>
 <section class="announcement" id="annoucements" aria-labelledby="announcement-title">
 <i class="bi bi-megaphone" aria-hidden="true"></i><div>
-<h2 id="announcement-title">New preprint: <a href="https://arxiv.org/abs/2611.32026" target="_blank" rel="noopener noreferrer">Aalen–Johansen as an augmented IPCW estimator</a></h2>
-<p>An exact identity explains why Aalen–Johansen works beyond Markov models and suggests how to further improve it.</p>
+<h2 id="announcement-title">New preprint: <a href="https://arxiv.org/abs/2612.17891" target="_blank" rel="noopener noreferrer">Group sequential analysis of pairwise treatment effects under continuing follow-up</a></h2>
+<p>Monitor net benefit, win ratio, and net win time as patients accrue and are followed continuously over time.</p>
 </div></section>
 <div class="home-layout">
 <div class="home-main">
